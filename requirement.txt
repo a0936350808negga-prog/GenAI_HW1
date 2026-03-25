@@ -1,0 +1,3 @@
+streamlit
+jieba
+google-generativeai
